@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1770818014,,"wq"
+|2,0,1770819073,,"wq"
 
 # Search String History (newest to oldest):
 
@@ -25,14 +25,30 @@
 # Registers:
 
 # File marks:
-'0  1  14  ~/file
-|4,48,1,14,1770818014,"~/file"
+'0  13  0  ~/.gitignore
+|4,48,13,0,1770819073,"~/.gitignore"
+'1  1  14  ~/file
+|4,49,1,14,1770818014,"~/file"
 
 # Jumplist (newest first):
+-'  13  0  ~/.gitignore
+|4,39,13,0,1770819073,"~/.gitignore"
+-'  1  0  ~/.gitignore
+|4,39,1,0,1770818969,"~/.gitignore"
+-'  1  14  ~/file
+|4,39,1,14,1770818014,"~/file"
 -'  1  14  ~/file
 |4,39,1,14,1770818014,"~/file"
 
 # History of marks within files (newest to oldest):
+
+> ~/.gitignore
+	*	1770819071	0
+	"	13	0
+	^	13	0
+	.	12	8
+	+	3	13
+	+	12	8
 
 > ~/file
 	*	1770818012	0
